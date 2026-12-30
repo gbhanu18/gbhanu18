@@ -8,7 +8,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/gbhanu18)
 [![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github)](https://github.com/gbhanu18)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gujjalabhanu94@gmail.com)
-[![Contact](https://img.shields.io/badge/Phone-Contact-EA4335?style=for-the-badge)](#:+91 8143183793)
+[![Contact](https://img.shields.io/badge/Phone-Contact-EA4335?style=for-the-badge)](#8143183793)
 
 </div>
 
