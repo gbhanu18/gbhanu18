@@ -1,7 +1,7 @@
 <!-- HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=200&section=header&text=BHANUPRAKASH&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=DATA%20ANALYST%20%7C%20DATA%20SCIENTIST&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=200&section=header&text=GUJJALA BHANUPRAKASH&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=DATA%20ANALYST%20%7C%20DATA%20SCIENTIST&descAlignY=55&descSize=18" width="100%"/>
 
 ### Turning Data Into Insights | Building Intelligent Solutions
 
