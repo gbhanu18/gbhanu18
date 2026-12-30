@@ -45,14 +45,14 @@ I'm Bhanuprakash, a B.Tech graduate in Computer Science and Engineering (AI/ML).
 
 🔗 [Live Application](https://bank-term-deposit-predict.streamlit.app)
 
-### 2. Bike Rental Performance Dashboard
+### 2. Bike Rental Performance Dashboard and Demand Prediction
 
 - Analyzed 17,379 hourly rental records.
 - Identified 64% growth in average daily rentals.
 - Developed an interactive performance dashboard.
 - Built XGBoost demand forecasting model.
 
-🔗 [View Dashboard](https://gbhanu18.github.io/bike-rental-dashboard/)
+🔗 [View Dashboard](https://gbhanu18.github.io/bike-rental-dashboard/) | [Live Prediction App](https://bike-rental-demand-predictor18.streamlit.app/)
 
 ### 3. House Price Prediction
 
@@ -62,7 +62,15 @@ I'm Bhanuprakash, a B.Tech graduate in Computer Science and Engineering (AI/ML).
 
 🔗 [Live Application](https://gbhanu18-house-price-prediction-app-21or8s.streamlit.app)
 
-### 4. Customer Churn Analysis
+### 4. Home Loan Default Prediction
+
+- Analyzed 307,511 loan applications using 7 related data files.
+- Compared four machine learning models.
+- Achieved 0.763 test ROC-AUC using tuned Gradient Boosting.
+
+🔗 [Live Application](https://home-loan-eligibility.streamlit.app) | [View Repository](https://github.com/gbhanu18/home-loan-eligibility)
+
+### 5. Customer Churn Analysis
 
 - Analyzed 7,032 customer records.
 - Identified customer churn patterns.
@@ -79,11 +87,19 @@ I'm Bhanuprakash, a B.Tech graduate in Computer Science and Engineering (AI/ML).
 
 ## 🎓 Education
 
-**B.Tech – Computer Science and Engineering (AI/ML)**
+| Qualification | Institution | Year | Score |
+|---|---|---|---|
+| B.Tech, CSE (AI/ML) | Kalasalingam Academy of Research and Education, Tamil Nadu | 2022 – 2026 | CGPA 7.8/10 |
+| Intermediate (MPC) | Narayana Junior College, Anantapur | 2020 – 2022 | 67.8% |
+| Class X | Sri Chaitanya School, Dharmavaram | 2019 – 2020 | 98.5% |
 
-Kalasalingam Academy of Research and Education
+## 📬 Contact
 
-2026 | CGPA: 7.8/10
+- 📍 Location: Bengaluru, Karnataka
+- 📱 Phone: +91 8143183793
+- 📧 Email: [gujjalabhanu94@gmail.com](mailto:gujjalabhanu94@gmail.com)
+- 💼 LinkedIn: [linkedin.com/in/gbhanu18](https://linkedin.com/in/gbhanu18)
+- 💻 GitHub: [github.com/gbhanu18](https://github.com/gbhanu18)
 
 ---
 
